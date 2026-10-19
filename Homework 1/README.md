@@ -23,10 +23,8 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 *   Branch 1: A 660 Ohm resistor and a red LED
 *   Branch 2: A 520 Ohm resistor and a red LED
 
-**Circuit Simulation:**
 ![Task 2 Circuit](./images/figure2.png)
 
-**Theoretical Calculations:**
 ![Task 2 Math](./images/math2.jpeg)
 
 **Results:**
@@ -36,3 +34,16 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 *   P1 = 78.48 mW (0.078W)
 *   P2 = 99.36 mW (0.099W)
 *   7.2V + 1.8V = 9V (KVL)
+
+## Task 3
+**Components used:** 
+*   A 12V DC power source
+*   A push button
+*   Two 220 Ohm resistors
+*   Two 100µF capacitors
+*   A red LED
+
+I used the values from the second course as the requirements are similar. After a first look, I’ve noticed that the parallel capacitor circuit takes longer to charge and discharge them into the led, as for the in series one, the situation is the opposite for both phenomena. 
+I chose the 50% threshold as there are pretty similar values in both charts at exactly 0.7 t. After experimenting in Falstad the timers actually came out very close to the written result, the only little exception being the parallel discharge one. 
+
+
