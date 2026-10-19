@@ -63,13 +63,15 @@ Series circuit:
 **Results (Calculations):**
 
 *   **Parallel Configuration (\(C_{eq} = 200\mu F\)):**
-    *   \(\tau_{charge} = 220\Omega \times 200\mu F = 44ms\)
-    *   \(\tau_{discharge} = 440\Omega \times 200\mu F = 88ms\)
-    *   Time to 6V (Charge) = \(0.7 \times 44ms\) = **30.8ms**
-    *   Time to 6V (Discharge) = \(0.7 \times 88ms\) = **61.6ms**
+    *   C_eq1 = 200µF
+    *   t_charge = 44ms
+    *   t_discharge = 88ms
+    *   Time to 6V (Charge 0 -> 6) = 30.8ms
+    *   Time to 6V (Discharge 12 -> 6) = 61.6ms
 
 *   **Series Configuration (\(C_{eq} = 50\mu F\)):**
-    *   \(\tau_{charge} = 220\Omega \times 50\mu F = 11ms\)
-    *   \(\tau_{discharge} = 440\Omega \times 50\mu F = 22ms\)
-    *   Time to 6V (Charge) = \(0.7 \times 11ms\) = **7.7ms**
-    *   Time to 6V (Discharge) = \(0.7 \times 22ms\) = **15.4ms**
+    *   C_eq2 = 50µF
+    *   t_charge = 11ms
+    *   t_discharge = 22ms
+    *   Time to 6V (Charge 0 -> 6)  = 7.7ms
+    *   Time to 6V (Discharge 12 -> 6) = 15.4ms
