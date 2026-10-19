@@ -8,10 +8,10 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 *   A red LED
 
 **Circuit Simulation:**
-![Task 1 Circuit](./images/)
+![Task 1 Circuit](./images/figure1.png)
 
 **Theoretical Calculations:**
-![Task 1 Math](./images/)
+![Task 1 Math](./images/math1.jpeg)
 
 **Results:**
 *   Current = 16mA
