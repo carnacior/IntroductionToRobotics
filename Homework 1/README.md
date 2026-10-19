@@ -24,10 +24,10 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 *   Branch 2: A 520 Ohm resistor and a red LED
 
 **Circuit Simulation:**
-![Task 2 Circuit](./images/task2_figure2.png)
+![Task 2 Circuit](./images/figure2.png)
 
 **Theoretical Calculations:**
-![Task 2 Math](./images/task2_math2.jpeg)
+![Task 2 Math](./images/math2.jpeg)
 
 **Results:**
 *   I1 (660Ω) = 10.9mA
