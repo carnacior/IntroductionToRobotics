@@ -46,4 +46,10 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 I used the values from the second course as the requirements are similar. After a first look, I’ve noticed that the parallel capacitor circuit takes longer to charge and discharge them into the led, as for the in series one, the situation is the opposite for both phenomena. 
 I chose the 50% threshold as there are pretty similar values in both charts at exactly 0.7 t. After experimenting in Falstad the timers actually came out very close to the written result, the only little exception being the parallel discharge one. 
 
+![Task 3 Circuit](./images/figure3.png)
 
+![Task 4 Circuit](./images/figure4.png)
+
+![Task 3 Math](./images/math3.jpeg)
+
+![Task 4 Math](./images/math4.jpeg)
