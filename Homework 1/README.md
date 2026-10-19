@@ -65,6 +65,8 @@ Series circuit:
 
 **Parallel discharge**
 
+According to my calculations this should've lasted for around 62ms but here it did for almost 77.
+
 ![](./images/ss21.png)
 ![](./images/ss22.png)
 ![](./images/ss23.png)
