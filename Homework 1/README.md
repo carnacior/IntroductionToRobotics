@@ -7,11 +7,9 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 *   Two 100 Ohm Resistors
 *   A red LED
 
-**Circuit Simulation:**
-![](./images/figure1.png)
+![Task 1 Circuit](./images/figure1.png)
 
-**Theoretical Calculations:**
-![](./images/math1.jpeg)
+![Task 1 Math](./images/math1.jpeg)
 
 **Results:**
 *   Current = 16mA
