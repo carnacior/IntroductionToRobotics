@@ -58,7 +58,29 @@ Series circuit:
 
 **Falstad statistics:**
 
+**Parallel charge**
 
+![](./images/ss11.png)
+![](./images/ss12.png)
+
+**Parallel discharge**
+
+![](./images/ss21.png)
+![](./images/ss22.png)
+![](./images/ss23.png)
+![](./images/ss24.png)
+
+**Series charge**
+
+![](./images/ss31.png)
+![](./images/ss32.png)
+
+**Series discharge**
+
+![](./images/ss41.png)
+![](./images/ss42.png)
+![](./images/ss43.png)
+![](./images/ss44.png)
 
 **Results (Calculations):**
 
