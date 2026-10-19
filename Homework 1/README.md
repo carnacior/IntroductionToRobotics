@@ -46,12 +46,30 @@ Fot this homework I used DeepSeek to help me reasses my calculations as I have m
 I used the values from the second course as the requirements are similar. After a first look, I’ve noticed that the parallel capacitor circuit takes longer to charge and discharge them into the led, as for the in series one, the situation is the opposite for both phenomena. 
 I chose the 50% threshold as there are pretty similar values in both charts at exactly 0.7 t. After experimenting in Falstad the timers actually came out very close to the written result, the only little exception being the parallel discharge one. 
 
-Parallel circuit
+Parallel circuit:
 ![Task 3 Circuit](./images/figure3.png)
 
-Series circuit
+Series circuit:
 ![Task 4 Circuit](./images/figure4.png)
 
 ![Task 3 Math](./images/math3.jpeg)
 
 ![Task 4 Math](./images/math4.jpeg)
+
+**Falstad statistics:**
+
+
+
+**Results (Calculations):**
+
+*   **Parallel Configuration (\(C_{eq} = 200\mu F\)):**
+    *   \(\tau_{charge} = 220\Omega \times 200\mu F = 44ms\)
+    *   \(\tau_{discharge} = 440\Omega \times 200\mu F = 88ms\)
+    *   Time to 6V (Charge) = \(0.7 \times 44ms\) = **30.8ms**
+    *   Time to 6V (Discharge) = \(0.7 \times 88ms\) = **61.6ms**
+
+*   **Series Configuration (\(C_{eq} = 50\mu F\)):**
+    *   \(\tau_{charge} = 220\Omega \times 50\mu F = 11ms\)
+    *   \(\tau_{discharge} = 440\Omega \times 50\mu F = 22ms\)
+    *   Time to 6V (Charge) = \(0.7 \times 11ms\) = **7.7ms**
+    *   Time to 6V (Discharge) = \(0.7 \times 22ms\) = **15.4ms**
