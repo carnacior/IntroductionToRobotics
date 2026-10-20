@@ -101,6 +101,11 @@ According to my calculations this should've lasted for around 62ms but here it d
     *   Time to 6V (Discharge 12 -> 6) = 15.4ms
 
 
-##Bonus
+## Bonus
 I modified the last circuit by adding a wire after R1 that leads right before the LED. After turning the power on the current on that wire flows towards the capacitors, but after they reach their maximum capacity it starts flowing the opposite way. Since now there is a shorter way for the current to flow from the capacitors to the LED, when the button is released I observed that it fades out much quicker as there are no resistor limiting it.
+
+
 ![](./images/bonus1.png)
+
+![](./images/bonus2.png)
+
