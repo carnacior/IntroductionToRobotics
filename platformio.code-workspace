@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "D:/robotica/platformio"
+		},
+		{
+			"name": "MyFirstProject",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
