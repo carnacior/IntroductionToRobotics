@@ -11,7 +11,7 @@ For this homework I built a simplified fan control and status panel using the ES
 
 ## Circuit Schematic and breadboard
 ![Circuit Schematic](./media/schematic.png)
-![Assembled Circuit](./media/breadboard.jpeg)
+![Assembled Circuit](./media/breadboard.png)
 
 ## Assembled Circuit
 ![Assembled Circuit](./media/poza1.jpeg)
