@@ -19,7 +19,7 @@ For this homework I built a simplified fan control and status panel using the ES
 ![Assembled Circuit](./media/poza3.jpeg)
 
 ## Video Demonstration
-[Click here to watch the video demonstration](LINK_AICI_LA_VIDEO)
+[Click here to watch the video demonstration]([LINK_AICI_LA_VIDEO](https://youtu.be/mvbWHAaVKR8))
 
 ## Features & Implementation
 *   **System Heartbeat:** The built-in LED blinks every 250ms using `millis()`, independently of the rest of the code.
