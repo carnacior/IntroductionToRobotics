@@ -8,11 +8,11 @@ For this homework, I implemented the Smart Lamp Controller from Laboratory 3. Th
 *   **Built-in LED (Heartbeat):** GPIO 2
 
 ## Circuit Schematic
-![Circuit Schematic](./images/schematic.png)
+![Circuit Schematic](./media/schematic.png)
 
 ## Breadboard
-![Circuit Schematic](./images/poza.jpeg)
-![Circuit Schematic](./images/breadboard.png)
+![Circuit Schematic](./media/poza.jpeg)
+![Circuit Schematic](./media/breadboard.png)
 
 ## Video Demonstration
 [Click here to watch the video demonstration]([LINK_AICI_LA_VIDEO](https://youtu.be/GkLoSPVKxRM?si=TaVwrkWhzuAg7oK2))
