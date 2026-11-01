@@ -15,7 +15,7 @@ For this homework, I implemented the Smart Lamp Controller from Laboratory 3. Th
 ![Circuit Schematic](./media/breadboard.png)
 
 ## Video Demonstration
-[Click here to watch the video demonstration]([LINK_AICI_LA_VIDEO](https://youtu.be/GkLoSPVKxRM?si=TaVwrkWhzuAg7oK2))
+[Click here to watch the video demonstration](https://youtu.be/GkLoSPVKxRM?si=TaVwrkWhzuAg7oK2)
 
 ## Key Design Decisions & Implementation Details
 
