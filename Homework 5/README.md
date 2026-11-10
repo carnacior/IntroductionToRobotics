@@ -1,6 +1,6 @@
 # Homework 5: Stop the Counter!
 
-For this homework, I built a reaction-based game using the ESP32, a 74HC595 shift register, a four-digit seven-segment display, and a joystick. The game displays a target number, and the player must start a countdown from 9999 and stop it as close to the target as possible. I used DeepSeek to help refine the non-blocking state machine and the bitwise logic for the display.
+For this homework, I built a reaction-based game using the ESP32, a 74HC595 shift register, a four-digit seven-segment display, and a joystick. The game displays a target number, and the player must start a countdown from 9999 and stop it as close to the target as possible. I used DeepSeek to help refine the non-blocking state machine, the real randomization for the value and to play the winning and losing songs.
 
 ## Hardware Connections
 *   **74HC595 Shift Register:**
