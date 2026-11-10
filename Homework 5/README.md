@@ -15,11 +15,13 @@ For this homework, I built a reaction-based game using the ESP32, a 74HC595 shif
 *   **Passive Buzzer:** GPIO 19 (via 220Ω resistor)
 
 ## Circuit Schematic & Photos
-![Circuit Schematic](./images/schematic.png)
-![Assembled Circuit](./images/circuit_photo.jpg)
+![Circuit Schematic](./media/schematic.png)
+![Breadboard](./media/breadboard.png)
+![Assembled Circuit](./media/poza1.jpeg)
+![Assembled Circuit2](./media/poza2.jpeg)
 
 ## Video Demonstration
-[Click here to watch the video demonstration](LINK_AICI_LA_VIDEO)
+[Click here to watch the video demonstration](https://youtu.be/0rNg3cKINfA?si=JXTzwE6HwE5Fy9aF)
 
 ## Game Mechanics & Controls
 *   **Initial State:** The game starts with a random target number displayed (e.g., `5.000`).
@@ -43,4 +45,4 @@ All display manipulation is done using bitwise operations on `uint8_t` patterns.
 To make the game replayable, the target number is randomized between 1000 and 8000 at startup and on every reset. The `randomSeed()` function is initialized using the floating analog noise from the joystick's X-axis, ensuring a different sequence of random numbers every time the board is powered on.
 
 ### 5. Non-Blocking Audio Feedback (Bonus)
-The game features a non-blocking sound system. If the player stops with an error of less than 50, a "Win" melody is played. Otherwise, a "Lose" melody is played. The audio is driven by a `millis()`-based state machine (`updateMelody()`), which plays notes sequentially without blocking the countdown or the display refresh.
+The game features a non-blocking sound system. If the player stops with an error of less than 50, a "Win" melody is played. Otherwise, a "Lose" melody is played. The audio is driven by a `millis()`-based state machine (`updateMelody()`), which plays notes sequentially without blocking the countdown or the display refresh. Still, when the notes are being played we can notice a subtle flicker on the display, since there are only 4 notes in each song, this remains acceptable and playable, we can even view it as a more amplified effect of the song.
