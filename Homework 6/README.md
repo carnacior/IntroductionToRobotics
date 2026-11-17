@@ -23,7 +23,7 @@ For this homework, I built an event-driven three-floor elevator control system u
 ## Circuit Schematic & Photos
 ![Circuit Schematic](./media/schematic.png)
 ![Breadboard](./media/breadboard.png)
-![Assembled Circuit](./media/poza.jpeg)
+![Assembled Circuit](./media/image.jpeg)
 
 ## Video Demonstration
 [Click here to watch the video demonstration](https://youtu.be/FYEzOrHsEo0?si=QwYXEwu-tekSTcN0)
