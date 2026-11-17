@@ -17,7 +17,8 @@ For this homework, I built an event-driven three-floor elevator control system u
     *   Request F2: GPIO 27
     *   Request F3: GPIO 14
     *   Movement Indicator: GPIO 13
-*   **Passive Buzzer:** GPIO 4 (driven via LEDC/PWM)
+*   **Passive Buzzer:** GPIO 4 with 220Ω resistor(driven via LEDC/PWM)
+*   **100nF Ceramic Decoupling Capacitor** on the VCC and GND for stability
 
 ## Circuit Schematic & Photos
 ![Circuit Schematic](./media/schematic.png)
