@@ -4,10 +4,18 @@
 For this homework, I designed and implemented a hardware-based adaptation of the popular horror game **Five Nights at Freddy's 4**, using the ESP32 and native ESP-IDF. I chose this specific game since I have been a FNAF fan since the first game came out and I tought it might bring out the most fun out of this homework given the hardware limitations. In addition, I think any fan would love to play the game with real life feedback from sensors kinda like the VR version. The project simulates the core mechanics of the game: managing limited resources (flashlight) while monitoring audio cues to survive until 6 AM. 
 
 To make the game playable in a live demonstration, the in-game time is scaled down: **1 in-game hour equals 15 real seconds**. The game features a minimalist map (the player's room, two doors, and a closet) and custom-made characters for the animatronics (Bonnie, Chica, and Foxy) and the player (Crying Child).
-![Bonnie](./media/bonnie.png)
-![Chica](./media/chica.png)
-![Foxy](./media/foxy.png)
-![CC](./media/cc.png)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="./media/foxy.png" width="120"><br>Foxy</td>
+      <td align="center"><img src="./media/cc.png" width="120"><br>Crying Child</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="./media/bonnie.png" width="120"><br>Bonnie</td>
+      <td align="center"><img src="./media/chica.png" width="120"><br>Chica</td>
+    </tr>
+  </table>
+</div>
 
 ## Objective
 Like all the games, you have to survive against haunted animatronics in an absurdly inconvenient way. In our scaled down game we are the Crying Child, a kid terrified by real life animatronics who is constantly bullied by his older brother, therefore having nightly nightmares about them. In those nightmares we have to fend against the three animatronics: Bonnie, Chica and Foxy. Our only tool is the flashlight which is activated with real light shone on the photoresistor. First we have to choose using the joystick out difficulty level and duration of the game and then hit the button for start. From the centre we can view the closet where Foxy may appear, when he does(using the flashlight) we have to shut the doors in his face to make him go away by putting out hand in front of the ultrasonic sensor. By using the joy stick to go either left of right we can view the halls where Bonnie and Chica roam. Here, the sound is crucial, we have to firstly listen for their footsteps, they may be at the end of the hall or right at our door. If while standing at the door we hear the breathing sound we MUST close the door and NOT shine our light to defend our butts. If there is no breathing we can still check with the flashlight to see if something is lurking at the end of the hall, which will make them go back where they came from. We have to use these tactics until the clock strikes 6 AM, when dawn comes and shines its light in the horrid dark of the house, ending our nightmare(only for now...). After either a succesful or tragic run we can replay by going back to the start menu.
