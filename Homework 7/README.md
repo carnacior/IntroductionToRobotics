@@ -34,16 +34,13 @@ The game maps the physical hardware components directly to the game's mechanics:
     *   *Footsteps:* When an animatronic moves.
     *   *Jumpscare / Game Over:* When you fail to block an attack.
     *   *Victory/ 6AM:* When you manage to stay alive for the whole night. It is the classic buzzer alarm of a digital clock.
-*   **The Clock (7-Segment Display):** Displays the current in-game hour (from 0 to 6). Surviving until 6 AM means winning the game. The display is exactly what an actual clock would use, adding a fine touch to the mechanic.
 
 ## Hardware Requirements
 *   ESP32 Development Board
 *   1x Photoresistor (LDR) + 10kΩ resistor (for the voltage divider)
 *   1x HC-SR04 Ultrasonic Sensor (for Foxy)
 *   1x Analog Joystick (X-axis and SW button)
-*   1x 74HC595 Shift Register + 7-Segment Display (for the clock)
 *   1x Passive Buzzer
-*   LEDs (optional, for visual feedback on doors/animatronics)
 *   Breadboard, jumper wires, and appropriate current-limiting resistors.
 
 ## Screen layout
