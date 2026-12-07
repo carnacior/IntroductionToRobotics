@@ -3,7 +3,7 @@
 ## Project Overview
 For this homework, I designed and implemented a hardware-based adaptation of the popular horror game **Five Nights at Freddy's 4**, using the ESP32 and native ESP-IDF. I chose this specific game since I have been a FNAF fan since the first game came out and I tought it might bring out the most fun out of this homework given the hardware limitations. In addition, I think any fan would love to play the game with real life feedback from sensors kinda like the VR version. The project simulates the core mechanics of the game: managing limited resources (flashlight) while monitoring audio cues to survive until 6 AM. 
 
-To make the game playable in a live demonstration, the in-game time is scaled down: **1 in-game hour equals 15 real seconds**. The game features a minimalist map (the player's room, two doors, and a closet) and custom-made characters for the animatronics (Bonnie, Chica, and Foxy) and the player (Crying Child).
+To make the game playable in a live demonstration, the in-game time is scaled down: **1 in-game hour equals 15 real seconds**, but we also have the full version for later use, we can take the demo as a tutorial as well. The game features a minimalist map (the player's room, two doors, and a closet) and custom-made characters for the animatronics (Bonnie, Chica, and Foxy) and the player (Crying Child).
 <div align="center">
   <table>
     <tr>
