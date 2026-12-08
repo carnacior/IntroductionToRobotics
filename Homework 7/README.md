@@ -48,7 +48,7 @@ I used Claude (Anthropic) as a coding assistant during development, mainly for c
 ## Circuit Schematic & Photos
 ![Circuit Schematic](./circuit/schematic.png)
 ![Breadboard](./circuit/breadboard.png)
-![Assembled Circuit](./media/poza.jpg)
+![Assembled Circuit](./media/poza.jpeg)
 
 ## Video Demonstration
 [Click here to watch the video demonstration](https://youtu.be/4DckNHdQGEw)
