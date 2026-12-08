@@ -48,10 +48,10 @@ I used Claude (Anthropic) as a coding assistant during development, mainly for c
 ## Circuit Schematic & Photos
 ![Circuit Schematic](./media/schematic.png)
 ![Breadboard](./media/breadboard.png)
-![Assembled Circuit](./media/assembled.jpg)
+![Assembled Circuit](./media/poza.jpg)
 
 ## Video Demonstration
-[Click here to watch the video demonstration](VIDEO_LINK_HERE)
+[Click here to watch the video demonstration](https://youtu.be/4DckNHdQGEw)
 
 ## Game Design
 
