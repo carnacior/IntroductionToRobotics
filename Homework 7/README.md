@@ -46,8 +46,8 @@ I used Claude (Anthropic) as a coding assistant during development, mainly for c
     *   ECHO: GPIO 18, through a voltage divider (2.2kΩ in series, 3.3kΩ to GND) so the ESP32 never sees 5V
 
 ## Circuit Schematic & Photos
-![Circuit Schematic](./media/schematic.png)
-![Breadboard](./media/breadboard.png)
+![Circuit Schematic](./circuit/schematic.png)
+![Breadboard](./circuit/breadboard.png)
 ![Assembled Circuit](./media/poza.jpg)
 
 ## Video Demonstration
